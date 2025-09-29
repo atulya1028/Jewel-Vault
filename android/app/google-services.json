@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "536916821849",
+    "project_id": "jewel-vault-72d6e",
+    "storage_bucket": "jewel-vault-72d6e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:536916821849:android:92925e7c0c861a8d4cae48",
+        "android_client_info": {
+          "package_name": "com.atulya.jewel_vault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTdAn99qm92vdCwXxlGl06sBQRRujabQk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
